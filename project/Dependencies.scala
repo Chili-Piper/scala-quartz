@@ -7,7 +7,7 @@ object Dependencies {
     // JDBC trigger corruption on a trigger-type change at the source. See scala-quartz #50.
     val quartz = "2.5.3"
     val doobie = "1.0.0-RC11"
-    val circe = "0.14.15"
+    val circe = "0.14.17"
     val munit = "1.0.2"
     val munitCatsEffect = "2.0.0"
     val postgres = "42.7.4"
